@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #1c1c1c, #333);
+    color: white;
+    transition: all 0.3s ease;
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.profile-section.rtl {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+.text {
+    flex: 1;
+    min-width: 250px;
+    text-align: left;
+}
+.profile-section.rtl .text {
+    text-align: right;
+}
+.image {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+}
+.profile-img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h1, h2 {
+    margin: 10px 0;
+}
+p {
+    line-height: 1.5;
+}
+.videos {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.video {
+    width: 300px;
+    position: relative;
+}
+.video img {
+    width: 100%;
+    border-radius: 10px;
+}
+.video img:hover {
+    width: 105%;
+    height:105% ;
+    border-radius: 10px;
+    box-shadow: #1c1c1c 10px 10px 10px 10px;
+
+}
+.lang-btn {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 30px;
+    transition: background 0.3s ease;
+}
+.lang-btn:hover {
+    background-color: #ff8533;
+}
+@media (max-width: 600px) {
+    .profile-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .profile-section.rtl {
+        flex-direction: column-reverse;
+    }
+    .text {
+        text-align: center;
+    }
+    .profile-section.rtl .text {
+        text-align: center;
+    }
+}
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+
+.profile-section.rtl {
+    flex-direction: row-reverse; 
+}
+
+
+.image {
+    flex: 1;
+    min-width: 150px;
+    text-align: center; 
+}
